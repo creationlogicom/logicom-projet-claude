@@ -4,14 +4,14 @@ Bienvenue dans le projet Claude de Logicom.
 
 ## Description
 
-Ce projet est un exemple de dépot utilisé pour démontrer le flux de travail GitHub.
+Ce projet est un exemple de dépôt utilisé pour démontrer le flux de travail GitHub.
 
 ## Installation
 
-1. Clonez le répository
-2. Installez les dépendences
+1. Clonez le repository
+2. Installez les dépendances
 3. Lancez l'application
 
 ## Utilisation
 
-Consultez la documantation pour plus de détails.
+Consultez la documentation pour plus de détails.
